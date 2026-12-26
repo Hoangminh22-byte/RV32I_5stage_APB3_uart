@@ -1,0 +1,30 @@
+Gate area 3.7536 um^2
+Level 0 Module top_riscv                                Gates=    125070 Cells=    5864 Area=  469465.8 um^2
+Level 1 Module HA                                       Gates=137        Cells=77       Area=     515.5 um^2
+Level 1 Module MT5                                      Gates=141        Cells=67       Area=     529.3 um^2
+Level 1 Module T1                                       Gates=52141      Cells=319      Area=  195718.6 um^2
+Level 2 Module T1/IM                                    Gates=50807      Cells=1        Area=  190712.5 um^2
+Level 2 Module T1/M3tang1                               Gates=120        Cells=66       Area=     451.7 um^2
+Level 2 Module T1/R1                                    Gates=850        Cells=190      Area=    3190.6 um^2
+Level 2 Module T1/pccount                               Gates=266        Cells=32       Area=    1001.0 um^2
+Level 1 Module T2                                       Gates=13218      Cells=2771     Area=   49616.3 um^2
+Level 2 Module T2/R2                                    Gates=1716       Cells=384      Area=    6443.7 um^2
+Level 2 Module T2/R32                                   Gates=11348      Cells=2308     Area=   42598.4 um^2
+Level 1 Module T3                                       Gates=4047       Cells=1418     Area=   15190.8 um^2
+Level 2 Module T3/ALu                                   Gates=2510       Cells=1063     Area=    9422.8 um^2
+Level 3 Module T3/ALu/csa_tree_eq_36_27_groupi          Gates=232        Cells=76       Area=     873.3 um^2
+Level 3 Module T3/ALu/final_adder_mux_result_20_15      Gates=180        Cells=41       Area=     678.2 um^2
+Level 3 Module T3/ALu/lt_16_31                          Gates=204        Cells=91       Area=     768.2 um^2
+Level 3 Module T3/ALu/lt_18_31                          Gates=203        Cells=92       Area=     764.5 um^2
+Level 3 Module T3/ALu/sll_27_33                         Gates=338        Cells=144      Area=    1268.7 um^2
+Level 3 Module T3/ALu/sra_29_42                         Gates=359        Cells=160      Area=    1350.0 um^2
+Level 3 Module T3/ALu/srl_28_33                         Gates=337        Cells=150      Area=    1265.0 um^2
+Level 2 Module T3/FAE                                   Gates=126        Cells=67       Area=     474.2 um^2
+Level 2 Module T3/FBE                                   Gates=140        Cells=75       Area=     525.5 um^2
+Level 2 Module T3/PCim                                  Gates=168        Cells=32       Area=     633.1 um^2
+Level 2 Module T3/R3                                    Gates=900        Cells=108      Area=    3378.2 um^2
+Level 1 Module T4                                       Gates=52037      Cells=283      Area=  195328.2 um^2
+Level 2 Module T4/DM                                    Gates=51044      Cells=115      Area=  191602.2 um^2
+Level 2 Module T4/R4                                    Gates=866        Cells=104      Area=    3253.1 um^2
+Level 1 Module UART                                     Gates=2228       Cells=633      Area=    8365.5 um^2
+Level 1 Module UART_BRIDGE                              Gates=729        Cells=103      Area=    2737.6 um^2

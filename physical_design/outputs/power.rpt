@@ -1,0 +1,93 @@
+*----------------------------------------------------------------------------------------
+*	Encounter 13.10-p003_1 (32bit) 04/17/2013 15:43 (Linux 2.6)
+*	
+*
+* 	Date & Time:	2026-Dec-26 08:24:45 (2026-Dec-26 02:24:45 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: top_riscv
+*
+*	Liberty Libraries used: 
+*	        /mnt/sda3/Physical_Design/PDK_sky130/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+*	        /mnt/sda3/Physical_Design/SRAM/views/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib
+*
+*	Power Domain used: 
+*		Rail:        VDD 	Voltage:        1.8 
+*
+*       Power View : av_tt
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile /mnt/sda3/Physical_Design/PD/outputs/power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        9.00702579 	   77.4093%
+Total Switching Power:       2.60948303 	   22.4268%
+Total Leakage Power:         0.01907385 	    0.1639%
+Total Power:                11.63558269 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         4.384      0.2845    2.54e-05       4.669       40.13 
+Macro                              3.836     0.02721     0.01903       3.882       33.36 
+IO                                     0           0           0           0           0 
+Combinational                     0.3468      0.9243   1.555e-05       1.271       10.92 
+Clock (Combinational)               0.44       1.373    9.02e-07       1.813       15.59 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                              9.007       2.609     0.01907       11.64         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       1.8      9.007       2.609     0.01907       11.64         100 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+core_clk                            0.44       1.373    9.02e-07       1.813       15.59 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)        0.44       1.373    9.02e-07       1.813       15.59 
+-----------------------------------------------------------------------------------------
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+* 		Highest Average Power:              T4/DM/u_dmem (sky130_sram_1kbyte_1rw1r_32x256_8): 	     1.947 
+* 		Highest Leakage Power:              T4/DM/u_dmem (sky130_sram_1kbyte_1rw1r_32x256_8): 	  0.009516 
+* 		Total Cap: 	1.27918e-10 F
+* 		Total instances in design:  5864
+* 		Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+* 		Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+
